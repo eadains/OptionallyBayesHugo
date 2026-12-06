@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Fisher-Information on Optionally Bayes</title>
+    <link>http://optionallybayes.com/tags/fisher-information/</link>
+    <description>Recent content in Fisher-Information on Optionally Bayes</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://optionallybayes.com/tags/fisher-information/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Joint Frequency-Severity Modeling with Multi-Output XGBoost</title>
+      <link>http://optionallybayes.com/posts/xgboost_vector_output/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/posts/xgboost_vector_output/</guid>
+      <description>Fitting claim frequency and severity simultaneously with a multi-output XGBoost model.</description>
+    </item>
+  </channel>
+</rss>

@@ -6,8 +6,50 @@
     <description>Recent content in Tags on Optionally Bayes</description>
     <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 11 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://optionallybayes.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Extreme-Value-Theory</title>
+      <link>http://optionallybayes.com/tags/extreme-value-theory/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/tags/extreme-value-theory/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fisher-Information</title>
+      <link>http://optionallybayes.com/tags/fisher-information/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/tags/fisher-information/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Insurance</title>
+      <link>http://optionallybayes.com/tags/insurance/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/tags/insurance/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Machine-Learning</title>
+      <link>http://optionallybayes.com/tags/machine-learning/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/tags/machine-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>http://optionallybayes.com/tags/python/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Xgboost</title>
+      <link>http://optionallybayes.com/tags/xgboost/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/tags/xgboost/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Exposures</title>
       <link>http://optionallybayes.com/tags/exposures/</link>
@@ -20,20 +62,6 @@
       <link>http://optionallybayes.com/tags/glm/</link>
       <pubDate>Sat, 11 Jul 2026 00:00:00 +0000</pubDate>
       <guid>http://optionallybayes.com/tags/glm/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Insurance</title>
-      <link>http://optionallybayes.com/tags/insurance/</link>
-      <pubDate>Sat, 11 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>http://optionallybayes.com/tags/insurance/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Python</title>
-      <link>http://optionallybayes.com/tags/python/</link>
-      <pubDate>Sat, 11 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>http://optionallybayes.com/tags/python/</guid>
       <description></description>
     </item>
     <item>
@@ -69,13 +97,6 @@
       <link>http://optionallybayes.com/tags/gam/</link>
       <pubDate>Wed, 18 Dec 2024 00:00:00 +0000</pubDate>
       <guid>http://optionallybayes.com/tags/gam/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Machine-Learning</title>
-      <link>http://optionallybayes.com/tags/machine-learning/</link>
-      <pubDate>Wed, 18 Dec 2024 00:00:00 +0000</pubDate>
-      <guid>http://optionallybayes.com/tags/machine-learning/</guid>
       <description></description>
     </item>
     <item>

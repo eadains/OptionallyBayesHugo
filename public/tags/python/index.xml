@@ -6,8 +6,15 @@
     <description>Recent content in Python on Optionally Bayes</description>
     <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 11 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://optionallybayes.com/tags/python/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Joint Frequency-Severity Modeling with Multi-Output XGBoost</title>
+      <link>http://optionallybayes.com/posts/xgboost_vector_output/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://optionallybayes.com/posts/xgboost_vector_output/</guid>
+      <description>Fitting claim frequency and severity simultaneously with a multi-output XGBoost model.</description>
+    </item>
     <item>
       <title>Handling Exposures in Insurance Modeling</title>
       <link>http://optionallybayes.com/posts/insurance_exposures/</link>

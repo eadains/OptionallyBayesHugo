@@ -2,6 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://optionallybayes.com/tags/extreme-value-theory/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/tags/fisher-information/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/tags/insurance/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/posts/xgboost_vector_output/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/tags/machine-learning/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/posts/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/tags/python/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/tags/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://optionallybayes.com/tags/xgboost/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://optionallybayes.com/tags/exposures/</loc>
     <lastmod>2026-07-11T00:00:00+00:00</lastmod>
   </url><url>
@@ -9,21 +39,6 @@
     <lastmod>2026-07-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://optionallybayes.com/posts/insurance_exposures/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://optionallybayes.com/tags/insurance/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://optionallybayes.com/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://optionallybayes.com/posts/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://optionallybayes.com/tags/python/</loc>
-    <lastmod>2026-07-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://optionallybayes.com/tags/</loc>
     <lastmod>2026-07-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://optionallybayes.com/tags/weights/</loc>
@@ -45,9 +60,6 @@
     <lastmod>2024-12-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://optionallybayes.com/tags/gam/</loc>
-    <lastmod>2024-12-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://optionallybayes.com/tags/machine-learning/</loc>
     <lastmod>2024-12-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://optionallybayes.com/tags/non-parametric-regression/</loc>
